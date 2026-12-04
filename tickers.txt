@@ -1,0 +1,76 @@
+# Börshajen: tickers som hämtas från Yahoo Finance (Yahoos skrivsätt).
+# En per rad. Allt efter # ignoreras. Lägg till nya köpkandidater här.
+
+# Index och valuta
+^OMX
+^GSPC
+SEK=X
+
+# Nuvarande innehav (2026-12-04)
+ASSA-B.ST
+ATCO-A.ST
+AZN.ST
+INVE-B.ST
+SAAB-B.ST
+SHB-A.ST
+JNJ
+JPM
+KO
+MSFT
+V
+WMT
+
+# Kandidater, Stockholm
+ABB.ST
+ALFA.ST
+ADDT-B.ST
+ATCO-B.ST
+BOL.ST
+EPI-A.ST
+ERIC-B.ST
+ESSITY-B.ST
+EVO.ST
+GETI-B.ST
+HEXA-B.ST
+HM-B.ST
+INDU-C.ST
+LIFCO-B.ST
+NDA-SE.ST
+NIBE-B.ST
+SAND.ST
+SCA-B.ST
+SEB-A.ST
+SKA-B.ST
+SKF-B.ST
+SWED-A.ST
+TELIA.ST
+TREL-B.ST
+VOLV-B.ST
+
+# Kandidater, USA
+AAPL
+NVDA
+AMZN
+GOOGL
+META
+AVGO
+TSLA
+BRK-B
+MA
+UNH
+LLY
+PG
+PEP
+COST
+HD
+XOM
+CVX
+ABBV
+MRK
+ORCL
+CRM
+ADBE
+NFLX
+AMD
+CAT
+GE
