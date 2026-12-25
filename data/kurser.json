@@ -1,8 +1,8 @@
 {
  "kalla": "Yahoo Finance v8 chart API (range=3mo, interval=1d)",
- "hamtad_start_utc": "2026-12-25T16:41:02+00:00",
- "hamtad_klar_utc": "2026-12-25T16:41:40+00:00",
- "hamtad_klar_unix": 1798216900,
+ "hamtad_start_utc": "2026-12-25T23:28:02+00:00",
+ "hamtad_klar_utc": "2026-12-25T23:28:44+00:00",
+ "hamtad_klar_unix": 1798241324,
  "antal_ok": 66,
  "antal_fel": 0,
  "kurser": {
@@ -297,7 +297,7 @@
   "SEK=X": {
    "ok": true,
    "pris": 10.4963,
-   "tid_unix": 1798214431,
+   "tid_unix": 1798239601,
    "valuta": "SEK",
    "borstid_zon": "Europe/London",
    "period_start": 1798156800,
